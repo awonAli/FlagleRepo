@@ -10,7 +10,13 @@
     right: -70px;
     height: 300px;
 }
-
+.playAgain {
+    cursor: pointer;
+    transition: all 1s,
+}
+.playAgain:hover {
+    color: blueviolet;
+}
 .customInfoDiv {
     max-width: 402px;
     border: 1px solid rgba(255, 255, 255, 0.23);

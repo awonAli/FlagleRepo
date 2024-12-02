@@ -721,7 +721,7 @@ const GameUnlimited = ({solution,UnlimitedHardMode}) => {
                                       paddingTop: !timerHover ? canvasWidth === 400 ? "3px" : canvasWidth === 360 ? "5px" : "7px" :
                                                                 canvasWidth === 400 ? "2px" : canvasWidth === 360 ? "4px" : "6px"
                                       }}>
-                            <span  onClick={handleIsUnlimitedClick} >Next Flagle</span>
+                            <span className='playAgain'  onClick={handleIsUnlimitedClick} >Play again</span>
                         </span>
                         <Button
                             id="share-btn"

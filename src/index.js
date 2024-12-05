@@ -15,7 +15,7 @@ ReactDOM.render(
         <Route path="/unlimited" element={<UnlimitedMode />} />
 
       </Routes>
-    </BrowserRouter>,
+    </BrowserRouter>
   </React.StrictMode>,
   document.getElementById('root')
 );

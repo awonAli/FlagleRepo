@@ -24,3 +24,10 @@
     flex-direction: column;
     margin: 20px auto;
 }
+
+@media (max-width: 575.98px) {
+
+    .dailyUnlimitedHomepage {
+        height: 240px;
+    }
+ }

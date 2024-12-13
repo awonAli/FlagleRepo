@@ -111,6 +111,18 @@ const HomePage = () => {
             Play Now
           </Link>
         </div>
+        <Link
+          to="/privacy"
+            style={{
+              display: "inline-block",
+              padding: "10px 20px",
+              marginTop: "2rem",
+              textDecoration: "none",
+              color: "#FFFFFF",
+            }}
+          >
+            Privacy Policy
+          </Link>
       </main>
     </div>
   );

@@ -5,6 +5,7 @@ import App from './App';
 import HomePage from './components/HomePage';
 import reportWebVitals from './reportWebVitals';
 import UnlimitedMode from './UnlimitedMode';
+import Privacy from './components/Privacy';
 
 ReactDOM.render(
   <React.StrictMode>
@@ -13,6 +14,7 @@ ReactDOM.render(
         <Route path="/" element={<HomePage />} />
         <Route path="/daily" element={<App />} />
         <Route path="/unlimited" element={<UnlimitedMode />} />
+        <Route path="/privacy" element={<Privacy />} />
 
       </Routes>
     </BrowserRouter>
